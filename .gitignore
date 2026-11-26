@@ -1,0 +1,14 @@
+# Private customer and generated data
+data/
+source_files/
+*.xlsx
+*.xls
+*.csv
+*.csv.gz
+*.zip
+.env
+.env.*
+.streamlit/secrets.toml
+__pycache__/
+*.py[cod]
+.venv/
